@@ -1,0 +1,4 @@
+# Dependências adicionais para rodar o notebook (o app não precisa delas)
+-r requirements.txt
+statsmodels>=0.14
+jupyter
