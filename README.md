@@ -6,7 +6,7 @@ Projeto da **Prova Substitutiva – POSTECH Data Analytics (Fase 4)**: um modelo
 
 [![Abrir o app no Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://SEU-APP.streamlit.app)
 
-👉 **https://SEU-APP.streamlit.app**
+👉 **https://marcelo-cruz-tech-challenge-4-sub.streamlit.app/**
 
 ## 📊 O que foi feito
 
