@@ -10,3 +10,5 @@ Rodar o app: `pip install -r requirements.txt` e `streamlit run app.py`
 Rodar o notebook: `pip install -r requirements_notebook.txt` (o backtest leva alguns minutos)
 
 Deploy: subir para um repositório no GitHub e, em share.streamlit.io, criar o app apontando para `app.py`.
+
+App publicado: https://marcelo-cruz-tech-challenge-4-sub.streamlit.app/
